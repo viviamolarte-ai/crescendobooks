@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://crescendobooks.it/sitemap-index.xml
